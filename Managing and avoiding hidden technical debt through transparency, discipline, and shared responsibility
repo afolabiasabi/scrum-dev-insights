@@ -1,0 +1,29 @@
+Technical debt is almost inevitable in software development. It refers to the extra work created when there are unintentionally flaws, premeditated or to make design decisions that optimize for speed in the short term but reduce product quality in the long run. Over time, this debt can cause instability, increase maintenance costs, and reduce the ability of the Scrum Team to maximize value delivery.
+
+The Scrum glossary defines technical debt as:
+
+“the typically unpredictable overhead of maintaining the product, often caused by less than ideal design decisions, contributing to the total cost of ownership. May exist unintentionally in the Increment or introduced purposefully to realize value earlier.”
+
+In Scrum, addressing technical debt is not the responsibility of a single role, but of the entire Scrum Team. If left unchecked, hidden technical debt undermines the Increment, lowers transparency, and threatens the product’s long-term sustainability.
+
+How Scrum Teams Can Avoid Hidden Technical Debt
+
+Definition of Done (DoD)
+
+A strong, agreed-upon Definition of Done ensures no Increment is considered complete if it carries unresolved issues. The DoD acts as a safeguard against hidden debt.
+
+Refinement and Transparency
+
+During Product Backlog Refinement, technical work (like refactoring or test automation) must be visible. Making technical debt transparent ensures stakeholders understand its impact.
+
+Collaboration Across Roles
+
+Developers bring technical expertise, Product Owners bring business priorities, and Scrum Masters coach on process. Together, they balance speed vs. sustainability.
+
+Frequent Inspection
+
+Sprint Reviews and Retrospectives are opportunities to discuss not only features delivered but also quality health. If teams openly inspect technical gaps, they can adapt before debt piles up.
+
+Continuous Improvement Practices
+
+Pair programming, automated testing, and CI/CD pipelines are practices that systematically reduce the chance of debt slipping in unnoticed.
